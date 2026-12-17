@@ -20,7 +20,7 @@
   "devDependencies": {
     "http-server": "14.1.1",
     "jest": "30.5.2",
-    "puppeteer-core": "26.0.0"
+    "puppeteer-core": "26.1.0"
   },
   "overrides": {
     "glob": "^14.0.6",
